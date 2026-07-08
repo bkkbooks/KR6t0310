@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6t0310/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 建康普説序案三十年前余寓若之建康山因應四來請而普説永祖之正宗也不知幾回今夏曬册偶少得十三章於蠧餘實是夢中説夢也隨徒乞壽梓充遺録感其懇志而頷焉維時明和乙酉新秋八十三老頑方面山題
+  hash: sha256:5497bdd1c349d871a6526df2a69bfc69e9c6e41a455e9127e6b7fe606bd22110
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0310_T_001-0721b07.h.1, level: 2, head_text: 建康普説序}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0310_T_001-0721b07.h.1}
+metadata:
+  title: 建康普説
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0310.xml
+hash: sha256:0d6e437b393fe92fa3da5ba75cf9d0c509b9aa209cd30410b009e49100ddb33a

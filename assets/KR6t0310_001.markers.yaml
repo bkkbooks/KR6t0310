@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6t0310/bkk/v1/markers/1
+seq: 1
+markers:
+  front: []
+  body:
+  - {type: line-break, offset: 0, content: '', id: T_0721b07}
+  - {type: paragraph-break, offset: 5, content: '', id: KR6t0310_T_001-0721b08.p.1, role: open}
+  - {type: 'tls:seg', offset: 5, content: '', id: KR6t0310_T_001-0721b08.s1}
+  - {type: line-break, offset: 5, content: '', id: T_0721b08}
+  - {type: punctuation, offset: 6, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 6, content: '', id: KR6t0310_T_001-0721b08.s2}
+  - {type: punctuation, offset: 10, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 10, content: '', id: KR6t0310_T_001-0721b08.s3}
+  - {type: punctuation, offset: 17, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 17, content: '', id: KR6t0310_T_001-0721b08.s4}
+  - {type: punctuation, offset: 18, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 18, content: '', id: KR6t0310_T_001-0721b08.s5}
+  - {type: line-break, offset: 22, content: '', id: T_0721b09}
+  - {type: punctuation, offset: 31, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 31, content: '', id: KR6t0310_T_001-0721b08.s6}
+  - {type: punctuation, offset: 35, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 35, content: '', id: KR6t0310_T_001-0721b08.s7}
+  - {type: punctuation, offset: 39, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 39, content: '', id: KR6t0310_T_001-0721b08.s8}
+  - {type: line-break, offset: 39, content: '', id: T_0721b10}
+  - {type: punctuation, offset: 48, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 48, content: '', id: KR6t0310_T_001-0721b08.s9}
+  - {type: punctuation, offset: 55, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 55, content: '', id: KR6t0310_T_001-0721b08.s10}
+  - {type: line-break, offset: 56, content: '', id: T_0721b11}
+  - {type: punctuation, offset: 63, content: 。, id: ''}
+  - {type: 'tls:seg', offset: 63, content: '', id: KR6t0310_T_001-0721b08.s11}
+  - {type: line-break, offset: 70, content: '', id: T_0721b12}
+  - {type: indent, offset: 70, content: 　, id: ''}
+  - {type: indent, offset: 70, content: 　, id: ''}
+  - {type: line-break, offset: 78, content: '', id: T_0721b13}
+  - {type: indent, offset: 78, content: 　, id: ''}
+  - {type: indent, offset: 78, content: 　, id: ''}
+  back: []
+hash: sha256:c1a464cbd803c8cb3ab5a9b58a1d43f0f4162bf886e954f28fa8f77f53c226dc

@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR6t0310/v1
+canonical_location: https://kanripo.org/bkk/KR6t0310/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0310_001.yaml, hash: 'sha256:0d6e437b393fe92fa3da5ba75cf9d0c509b9aa209cd30410b009e49100ddb33a'}
+  - {seq: 2, filename: KR6t0310_002.yaml, hash: 'sha256:33fcb032970c8f43ebc6757b5b63b012f4d51a4dc9fe8cc7b83028c3251ed684'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0310_001.markers.yaml, hash: 'sha256:c1a464cbd803c8cb3ab5a9b58a1d43f0f4162bf886e954f28fa8f77f53c226dc'}
+  - {seq: 2, role: markers, filename: assets/KR6t0310_002.markers.yaml, hash: 'sha256:f90707f6bf16652b94eb8684335162a40c0827ea6dda0451cc379952aac5edb3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 87
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 22131
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0310_T_002-0721b15.h.2
+    span:
+    - body
+    - 0
+    - 22131
+  label: 建康面山和尚普説十三章
+  type: section
+  level: 2
+metadata:
+  title: 建康普説
+  identifiers:
+    krp: KR6t0310
+    canon: T
+    vol: '82'
+    'no': '2604'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0310.xml
+  edition:
+    short: bkk
+hash: sha256:c2f80c50197d8bb77333f3f4062894214350f64cbf1ae2ecb8a23a855d96d6e3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
